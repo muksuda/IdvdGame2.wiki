@@ -61,5 +61,5 @@ Answer : a variable to be a set of predefined constants. The variable that have 
 
 
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
-Answer : Interfaces is the method that can hold the value in the same variable.
+Answer : Interfaces is the method that can hold the value in the same variable differenct data types.
  
