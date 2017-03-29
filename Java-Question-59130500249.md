@@ -16,8 +16,7 @@ Answer : Primative data types supported by Java are byte,short, int,long,float,d
 
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
 
-a keyword  identifies the class related thing. This means the given Method or variable is not instance related but Class related. It can be accessed 
-           without creating the instance of a Class.
+Answer : a keyword  identifies the class related thing. This means the given Method or variable is not instance related   but Class related. It can be accessed  without creating the instance of a Class. it mean you can call variable or method and no need to declare a new object of the class
 
 
 
